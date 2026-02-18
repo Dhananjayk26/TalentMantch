@@ -1,0 +1,30 @@
+{
+  "python": {
+    "category": "programming",
+    "synonyms": ["python", "python3"]
+  },
+  "django": {
+    "category": "framework",
+    "synonyms": ["django"]
+  },
+  "sql": {
+    "category": "database",
+    "synonyms": ["sql", "mysql", "postgresql"]
+  },
+  "machine learning": {
+    "category": "ai",
+    "synonyms": ["machine learning", "ml"]
+  },
+  "marketing": {
+    "category": "marketing",
+    "synonyms": ["seo", "digital marketing", "content marketing"]
+  },
+  "finance": {
+    "category": "finance",
+    "synonyms": ["accounting", "financial analysis", "tally"]
+  },
+  "mechanical": {
+    "category": "engineering",
+    "synonyms": ["autocad", "solidworks"]
+  }
+}

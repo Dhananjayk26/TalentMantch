@@ -1,0 +1,22 @@
+# Backend Python dependencies for the hr_ai project
+# Django (project created with Django 5.1.5)
+Django==5.1.5
+
+# Django REST Framework
+djangorestframework
+
+# JWT auth for DRF
+djangorestframework-simplejwt
+
+# CORS headers middleware
+django-cors-headers
+
+# PDF text extraction
+pdfplumber
+
+# spaCy for NLP (also download model after installing)
+spacy
+
+# After installing, run:
+#   python -m spacy download en_core_web_sm
+# to install the English model used by the project
